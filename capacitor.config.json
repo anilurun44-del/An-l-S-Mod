@@ -1,0 +1,11 @@
+{
+  "appId": "com.anil.anilsmod",
+  "appName": "Anıl's Mod",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#12100e"
+  }
+}
