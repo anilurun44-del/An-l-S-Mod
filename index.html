@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#12100e" />
+    <title>Anıl's Mod</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <div id="hud">
+        <div id="brand"><b>ANIL'S</b> MOD <span>SANDBOX</span></div>
+
+        <div id="weaponInfo">
+          <div id="wName">Alev Makinesi</div>
+          <div id="wBar"><div id="wFill"></div></div>
+        </div>
+
+        <div class="top-right">
+          <button class="chip" id="btnSpawn">Ekle</button>
+          <button class="chip" id="btnReset">Sıfırla</button>
+          <button class="chip" id="btnSound">Ses</button>
+        </div>
+
+        <div id="crosshair"></div>
+        <div id="joystick"><div id="joyKnob"></div></div>
+
+        <div class="pad">
+          <button id="btnWeapon"><b>Alev</b><span>silah</span></button>
+          <button id="btnGrab">TUT</button>
+          <button id="btnJump">ZIPLA</button>
+          <button id="btnFire">ATEŞ</button>
+        </div>
+
+        <div id="spawnMenu">
+          <h3>Eşya Üret <button class="chip" id="btnCloseMenu" style="padding:4px 10px">Kapat</button></h3>
+          <div id="spawnGrid">
+            <button class="spawnItem" data-type="crate">Kutu</button>
+            <button class="spawnItem" data-type="bigCrate">Büyük Sandık</button>
+            <button class="spawnItem" data-type="barrel">Metal Varil</button>
+            <button class="spawnItem" data-type="boomBarrel">Patlayıcı Varil</button>
+            <button class="spawnItem" data-type="ball">Top</button>
+            <button class="spawnItem" data-type="concrete">Beton Blok</button>
+            <button class="spawnItem wide" data-type="wall">Duvar</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="start">
+        <div class="sub">Mobil 3B Sandbox</div>
+        <h1><em>ANIL'S</em> MOD</h1>
+        <div class="controls">
+          <b>Sol alt</b><span>Joystick ile yürü</span>
+          <b>Sağ taraf</b><span>Sürükle: etrafa bak</span>
+          <b>ATEŞ</b><span>Alev, tüfek, balta, işaret fişeği</span>
+          <b>TUT</b><span>Eşyayı tut, tekrar bas ve fırlat</span>
+          <b>ZIPLA</b><span>Zıpla</span>
+          <b>Ekle</b><span>Kutu, varil, top üret</span>
+          <b>SİLAH</b><span>Silah değiştir</span>
+          <b>Klavye</b><span>WASD, fare, Boşluk, E, Q, 1-5</span>
+        </div>
+        <div class="go">Başlamak için dokun</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
